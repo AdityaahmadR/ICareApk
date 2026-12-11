@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "967396807685",
+    "firebase_url": "https://icareiot-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "icareiot",
+    "storage_bucket": "icareiot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:967396807685:android:9f055b51bf87ce2601f86c",
+        "android_client_info": {
+          "package_name": "com.example.i_care_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWL7CMei-0Wyr7bbPZFE9VuoAgEq1BdKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
